@@ -20,9 +20,8 @@ export default function About() {
               <ButterflyShape className="size-6 text-rose-ink" />
               <span className="h-px flex-1 bg-gradient-to-r from-[var(--neon)]/50 to-transparent" />
             </div>
-            <h1 className="arrive display mt-8 flex items-center gap-4" style={{ animationDelay: "80ms" }}>
+            <h1 className="arrive display mt-8" style={{ animationDelay: "80ms" }}>
               <span data-perch="home">Hi, I’m Urvi</span>
-              <ButterflyShape className="butterfly-float size-10 shrink-0 text-rose-ink sm:size-12" />
             </h1>
             <div className="arrive mt-8 space-y-5 text-lg text-pretty text-ink/85 sm:text-xl sm:leading-[1.6]" style={{ animationDelay: "160ms" }}>
               {about.map((text) => (
@@ -42,12 +41,9 @@ export default function About() {
         <Section id="education" title="Education">
           <div data-perch="row" className="rise text-lg sm:text-xl">
             <h3 className="text-2xl font-medium sm:text-[28px]">
-              <span data-perch-text>{education.school}</span>
+              <span data-perch-text>{education.degree}</span>
             </h3>
-            <p className="mt-2">{education.degree}</p>
-            <p className="text-muted">
-              {education.dates}, {education.text}
-            </p>
+            <p className="mt-2 text-muted">{education.dates}</p>
           </div>
         </Section>
 

@@ -40,7 +40,7 @@ export function BlossomBranch() {
       viewBox="0 0 620 300"
       fill="none"
       aria-hidden="true"
-      className="pointer-events-none absolute top-12 right-0 w-[62vw] max-w-[980px] overflow-visible sm:top-20 sm:w-[60vw]"
+      className="pointer-events-none absolute top-[72px] right-0 w-[62vw] max-w-[980px] overflow-visible sm:top-20 sm:w-[60vw]"
     >
       <g className="branch-sway">
         {twigs.map((t) => (

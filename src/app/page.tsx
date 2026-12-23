@@ -72,7 +72,7 @@ export default function Home() {
         </Section>
 
         <Section id="numbers" title="By the numbers" wide>
-          <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-4">
+          <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
             {stats.map((stat) => (
               <div key={stat.label} data-perch="row" className="rise row">
                 <dt className="font-serif text-[44px] leading-none text-rose-ink italic sm:text-[52px]">

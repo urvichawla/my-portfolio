@@ -197,10 +197,8 @@ export const about = [
 ]
 
 export const education = {
-  school: "Bennett University",
   degree: "B.Tech in Computer Science",
   dates: "2022 – 2026",
-  text: "GPA 8.8 out of 10",
 };
 
 export const skills = [
@@ -226,7 +224,7 @@ export const awards = [
   },
   {
     title: "Top 5% of college",
-    text: "first semester, 9.5 SGPA",
+    text: "first semester",
     href: "https://drive.google.com/file/d/1kd-JgZFBSPhyietK7Ke1su7win_mPkkI/view",
   },
 ];
@@ -251,7 +249,6 @@ export const stats = [
   { value: "50", label: "people use the notetaker I built" },
   { value: "~70%", label: "faster note-taking after calls" },
   { value: "4", label: "side projects shipped" },
-  { value: "8.8", label: "GPA at Bennett University" },
 ];
 
 export const notes = [

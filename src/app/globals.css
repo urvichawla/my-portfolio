@@ -336,11 +336,12 @@ html[data-theme="dark"] { color-scheme: dark; }
 }
 
 .arrive { animation: arrive 0.9s var(--soft-out) both; }
+@keyframes lift { from { opacity: 0; transform: translateY(12px); } }
 @keyframes arrive { from { opacity: 0; transform: translateY(8px); filter: blur(5px); } }
 
 @supports (animation-timeline: view()) {
   .rise, .card {
-    animation: arrive linear both;
+    animation: lift linear both;
     animation-timeline: view();
     animation-range: entry 0% entry min(100%, 140px);
   }
@@ -395,10 +396,13 @@ html[data-theme="dark"] { color-scheme: dark; }
   100% { opacity: 0; transform: translate(-50px, 1080px) rotate(430deg); }
 }
 
+.garden { content-visibility: auto; contain-intrinsic-size: auto 330px; }
 .garden g.stem { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite alternate; }
-.garden g.stem:nth-child(3n) { animation-duration: 5.5s; }
-.garden g.stem:nth-child(3n + 1) { animation-duration: 4.8s; animation-delay: -2s; }
-.hang { transform-origin: 0 0; animation: hang 5s ease-in-out infinite alternate; }
+.garden g:nth-child(3n) > .stem { animation-duration: 5.5s; }
+.garden g:nth-child(3n + 1) > .stem { animation-duration: 4.8s; animation-delay: -2s; }
+.unfurl { transform-origin: 50% 0; animation: unfurl 1s var(--soft-out) both; }
+@keyframes unfurl { from { opacity: 0; transform: scale(0.75, 0.25); } }
+.hang { will-change: transform; transform-origin: 50% 0; animation: hang 5s ease-in-out infinite alternate; }
 @keyframes hang { from { transform: rotate(-2deg); } to { transform: rotate(2.4deg); } }
 
 .wings { transform-box: view-box; transform-origin: 13px 12px; animation: flap 2.6s ease-in-out infinite; }
@@ -490,7 +494,6 @@ html[data-theme="dark"] { color-scheme: dark; }
   .cr-bloom { transform-box: fill-box; transform-origin: center; animation: cr-bloom 5s ease-in-out infinite; }
   .cr-shoot { stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 24 200; stroke-dashoffset: 224; opacity: 0; animation: cr-shoot 9s ease-in 2s infinite; filter: drop-shadow(0 0 4px #c9dcff); }
   .cr-firefly { fill: #ffd9a0; filter: drop-shadow(0 0 4px #ffd9a0); opacity: 0; animation: cr-firefly 5.5s ease-in-out infinite; }
-  .butterfly-float { animation: cr-float 4s ease-in-out infinite; }
   @keyframes cr-tail { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(4deg); } }
   @keyframes cr-breathe { 50% { transform: scale(1.03, 1.05); } }
   @keyframes cr-headbob { 50% { transform: translateY(1.5px) rotate(-1deg); } }
@@ -545,13 +548,12 @@ html[data-theme="dark"] { color-scheme: dark; }
   @keyframes cr-bloom { 0%, 100% { transform: rotate(0) scale(1); } 50% { transform: rotate(10deg) scale(1.06); } }
   @keyframes cr-shoot { 0% { stroke-dashoffset: 224; opacity: 0; } 2% { opacity: 1; } 14% { stroke-dashoffset: 0; opacity: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }
   @keyframes cr-firefly { 0%, 100% { opacity: 0; transform: translate(0, 0); } 50% { opacity: 1; transform: translate(10px, -14px); } }
-  @keyframes cr-float { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-6px) rotate(6deg); } }
-  @media (prefers-reduced-motion: reduce) { .cozy *, .butterfly-float { animation: none !important; } }
+  @media (prefers-reduced-motion: reduce) { .cozy * { animation: none !important; } }
 }
 
 @layer components {
-  .moon-toggle { background: radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--neon) 10%, transparent), transparent 70%); }
-  [data-theme="dark"] .moon-toggle { border-color: color-mix(in oklab, var(--neon) 45%, transparent); box-shadow: 0 0 14px color-mix(in oklab, var(--neon) 35%, transparent), inset 0 0 10px color-mix(in oklab, var(--neon) 20%, transparent); background: radial-gradient(circle, color-mix(in oklab, var(--neon) 28%, transparent), transparent 72%); }
+  .moon-toggle { background: radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--neon) 10%, transparent), transparent 70%), var(--card); }
+  [data-theme="dark"] .moon-toggle { border-color: color-mix(in oklab, var(--neon) 45%, transparent); box-shadow: 0 0 14px color-mix(in oklab, var(--neon) 35%, transparent), inset 0 0 10px color-mix(in oklab, var(--neon) 20%, transparent); background: radial-gradient(circle, color-mix(in oklab, var(--neon) 28%, transparent), transparent 72%), var(--card); }
   .moon-tube { stroke: var(--neon); stroke-width: 1.6; }
   .moon-inner { stroke: var(--neon); stroke-width: 1; opacity: .7; }
   .moon-star { fill: var(--neon); transform-box: fill-box; transform-origin: center; animation: moon-twinkle 2.4s ease-in-out infinite; }
