@@ -1,4 +1,4 @@
-import { contact, site } from "@/content/site";
+import { contact } from "@/content/site";
 
 export const icons: Record<string, React.ReactNode> = {
   GitHub: (
@@ -30,7 +30,7 @@ export const icons: Record<string, React.ReactNode> = {
 };
 
 export function SocialLinks({ only }: { only?: string[] }) {
-  const links = [...contact, { label: "Resume", value: "", href: site.resume }].filter((link) => !only || only.includes(link.label));
+  const links = contact.filter((link) => !only || only.includes(link.label));
   return (
     <ul className="flex flex-wrap items-center gap-1.5">
       {links.map((link) => (

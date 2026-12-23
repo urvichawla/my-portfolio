@@ -11,4 +11,4 @@ Opens on http://localhost:4600
 
 - Text, jobs and links: `src/content/site.ts`
 - Projects: `src/content/projects.ts`
-- Resume: `public/urvi-chawla-resume.pdf`
+- Resume page: `src/content/resume.ts` (the file it links to is `resumeFile` in `src/content/site.ts`)

@@ -1,6 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
+import { Cat } from "./cat";
 import { TechIcon, techColor } from "./tech-icon";
 
 const petal = "M0 0 C-10 -6 -13 -17 -6 -23 L0 -19.5 L6 -23 C13 -17 10 -6 0 0 Z";
@@ -108,32 +109,7 @@ export function SkillTree({ items }: { items: string[] }) {
         </g>
 
         <g transform="translate(-38 66)">
-          <ellipse cx="268" cy="522" rx="84" ry="6" fill="#000" opacity=".2" />
-          <g className="cr-breathe" style={{ transformOrigin: "270px 520px" }}>
-            <path d="M220 518 C214 496 236 476 276 476 C312 476 330 494 326 518 Z" fill="url(#st-cat)" className="cr-line" />
-            <path d="M236 488 C250 482 262 482 270 486 M296 484 C306 486 314 492 318 500" className="cr-fur" />
-          </g>
-          <g className="cr-tail" style={{ transformOrigin: "222px 520px" }}>
-            <path d="M222 516 C200 518 204 532 234 530 C262 528 292 526 306 520" className="cr-tail-line" />
-            <path d="M222 516 C200 518 204 532 234 530 C262 528 292 526 306 520" className="cr-tail-fill" />
-          </g>
-          <g className="cr-headbob" style={{ transformOrigin: "320px 510px" }}>
-            <path d="M288 476 C284 462 286 448 292 442 C300 446 308 456 312 466 Z" fill="url(#st-cat)" className="cr-line" />
-            <path d="M292 470 C291 462 292 455 294 451 C298 455 302 460 304 466 Z" fill="#f7b6ca" />
-            <path d="M318 466 C322 456 330 446 338 442 C342 448 344 462 342 476 Z" fill="url(#st-cat)" className="cr-line" />
-            <path d="M324 464 C327 458 332 452 336 450 C338 455 339 462 338 468 Z" fill="#f7b6ca" />
-            <path d="M280 496 C278 474 294 460 314 460 C336 460 350 474 348 496 C352 500 350 506 346 508 C340 518 326 522 314 522 C300 522 288 518 282 508 C277 506 276 500 280 496 Z" fill="url(#st-cat)" className="cr-line" />
-            <path d="M293 495 q6 6 12 0 M322 495 q6 6 12 0" stroke="#5a3a48" strokeWidth="1.9" fill="none" strokeLinecap="round" />
-            <ellipse cx="294" cy="505" rx="6.5" ry="3.6" fill="#ff9fbe" opacity=".65" />
-            <ellipse cx="334" cy="505" rx="6.5" ry="3.6" fill="#ff9fbe" opacity=".65" />
-            <path d="M312 501 h4 l-2 2.4 z" fill="#f08aab" />
-            <path d="M310 506 q2 2.4 4 0 q2 2.4 4 0" stroke="#c9708e" strokeWidth="1.3" fill="none" strokeLinecap="round" />
-          </g>
-          <ellipse cx="304" cy="520" rx="9" ry="5" fill="#fff8fa" className="cr-line" />
-          <ellipse cx="328" cy="520" rx="9" ry="5" fill="#fff8fa" className="cr-line" />
-          {[0, 1.3, 2.6].map((d, i) => (
-            <text key={i} x={350 + i * 6} y={462 - i * 4} className="cr-zzz" style={{ animationDelay: `${d}s` }}>z</text>
-          ))}
+          <Cat fill="url(#st-cat)" />
         </g>
 
         <g className="st-note">

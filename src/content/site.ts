@@ -5,7 +5,7 @@ export const site = {
   intro: "Full-stack developer. I build tools people use at work.",
   description:
     "Urvi Chawla is a full-stack developer at CloudHire and the maker of debuggd, Purged, Promptr and Panelly.",
-  resume: "/urvi-chawla-resume.pdf",
+  resumeFile: "/urvi-chawla-resume.pdf",
 };
 
 export const pages = [
@@ -13,6 +13,7 @@ export const pages = [
   { href: "/work", label: "Work" },
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
+  { href: "/resume", label: "Resume" },
 ];
 
 export type Flow = {

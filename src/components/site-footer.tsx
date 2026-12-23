@@ -35,9 +35,6 @@ export function SiteFooter() {
                     <a href={c.href} target="_blank" rel="noreferrer" className={link}>{c.label}</a>
                   </li>
                 ))}
-              <li>
-                <a href={site.resume} target="_blank" className={link}>Resume</a>
-              </li>
             </ul>
           </div>
         </div>

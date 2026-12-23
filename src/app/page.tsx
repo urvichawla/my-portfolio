@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Avatar } from "@/components/avatar";
 import { BlossomBranch } from "@/components/blossom-branch";
 import { CopyEmail } from "@/components/copy-email";
@@ -39,14 +40,12 @@ export default function Home() {
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <CopyEmail email={site.email} />
-              <a
-                href={site.resume}
-                target="_blank"
-                rel="noreferrer"
+              <Link
+                href="/resume"
                 className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 text-[15px] transition-[border-color,translate] hover:-translate-y-0.5 hover:border-petal-deep"
               >
-                Resume <span aria-hidden="true">↗</span>
-              </a>
+                Resume
+              </Link>
               <span aria-hidden="true" className="mx-1 h-6 w-px bg-line max-sm:hidden" />
               <SocialLinks only={["GitHub", "LinkedIn", "LeetCode"]} />
             </div>

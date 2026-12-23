@@ -3,7 +3,7 @@
 import { motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { pages, site } from "@/content/site";
+import { pages } from "@/content/site";
 import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
@@ -32,7 +32,6 @@ export function SiteHeader() {
               )}
             </Link>
           ))}
-          <a href={site.resume} target="_blank" className="nav-link py-1.5">Resume</a>
         </div>
         <ThemeToggle />
       </nav>

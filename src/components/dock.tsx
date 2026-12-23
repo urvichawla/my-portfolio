@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { contact, site } from "@/content/site";
+import { contact } from "@/content/site";
 import { icons } from "./social-links";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -37,8 +37,6 @@ const pages = [
   },
 ];
 
-const links = [...contact, { label: "Resume", value: "", href: site.resume }];
-
 export function Dock() {
   return (
     <nav
@@ -51,7 +49,7 @@ export function Dock() {
         </Link>
       ))}
       <span aria-hidden="true" className="mx-1 h-6 w-px bg-line max-sm:hidden" />
-      {links.map((link) => (
+      {contact.map((link) => (
         <a
           key={link.label}
           href={link.href}
@@ -64,6 +62,9 @@ export function Dock() {
           <Icon>{icons[link.label]}</Icon>
         </a>
       ))}
+      <Link href="/resume" aria-label="Resume" title="Resume" className={button}>
+        <Icon>{icons.Resume}</Icon>
+      </Link>
       <span aria-hidden="true" className="mx-1 h-6 w-px bg-line" />
       <ThemeToggle />
     </nav>
