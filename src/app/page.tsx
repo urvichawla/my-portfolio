@@ -9,8 +9,9 @@ import { ProjectCard } from "@/components/project-card";
 import { Skills } from "@/components/skills";
 import { Section } from "@/components/section";
 import { SocialLinks } from "@/components/social-links";
+import { RightNow } from "@/components/right-now";
 import { projects } from "@/content/projects";
-import { notes, now, site, stats } from "@/content/site";
+import { notes, site, stats } from "@/content/site";
 
 export default function Home() {
   return (
@@ -96,11 +97,8 @@ export default function Home() {
           </ul>
         </Section>
 
-        <Section id="now" title="Right now">
-          <p className="rise max-w-[62ch] text-lg text-pretty sm:text-xl sm:leading-[1.6]">
-            <span className="text-rose-ink">{now.date} — </span>
-            <span className="text-muted">{now.text}</span>
-          </p>
+        <Section id="now" title="Right now" wide>
+          <RightNow />
         </Section>
       </main>
     </>

@@ -242,8 +242,11 @@ export const contact = [
 ];
 
 export const now = {
-  date: "December 2026",
-  text: "Building CloudHire’s live-call floor — the scheduling, waiting rooms and auto-connect that pair candidates with closers in real time. Lately that means a lot of Next.js 16 and Supabase.",
+  where: "At CloudHire",
+  title: "Reaching candidates on every channel",
+  text: "A recruiter sets up one sequence, and it goes out by email, WhatsApp, LinkedIn and AI phone calls. It stops when someone applies or unsubscribes.",
+  tools: ["Node.js", "BullMQ", "Redis", "PostgreSQL"],
+  href: "/work",
 };
 
 export const stats = [
@@ -254,20 +257,36 @@ export const stats = [
 
 export const notes = [
   {
-    title: "new Date() can break a static build",
-    text: "Next.js 16 throws on new Date() during prerender — it counts as an unstable value. Hardcode it or cache it.",
+    title: "A successful API call doesn’t mean success",
+    text: "A 200 response only tells you the server accepted the request. It doesn’t guarantee the database, background job or UI reached the expected state.",
   },
   {
-    title: "A 200 isn’t a green light",
-    text: "A webhook returning 200 doesn’t mean the screen updated. Now I check the table the user actually looks at, not just the response.",
+    title: "Distributed systems fail in unexpected ways",
+    text: "Retries, duplicate requests and partial failures are normal. Idempotency and proper failure handling aren’t optional when building reliable workflows.",
   },
   {
-    title: "No camera, no captions",
-    text: "Automating a meeting, the captions button disappears when there’s no media device. A fake silent mic and a black camera bring it back.",
+    title: "Redis is more than just a cache",
+    text: "Using Redis for queues, rate limiting and temporary state taught me how much goes into coordinating asynchronous work without overloading the database.",
   },
   {
-    title: "Postgres enums are picky",
-    text: "You can’t insert a new enum value until you ALTER TYPE to add it first. That one cost me an afternoon.",
+    title: "Database migrations need a plan",
+    text: "Schema changes aren’t just about updating models. Existing data, constraints, deployment order and backward compatibility matter just as much.",
+  },
+  {
+    title: "Static rendering exposes hidden assumptions",
+    text: "Code that works perfectly in the browser can fail during prerendering. Understanding server and client execution boundaries makes debugging much easier.",
+  },
+  {
+    title: "Logs tell only half the story",
+    text: "When debugging production issues, I look beyond error messages — request flows, database state, network failures and what the user actually experienced.",
+  },
+  {
+    title: "Background jobs need to be reliable",
+    text: "Enqueuing a task is the easy part. Handling retries, failures, concurrency and duplicate execution is what makes a background processing system dependable.",
+  },
+  {
+    title: "Performance is an architectural decision",
+    text: "Efficient queries, caching, pagination and choosing the right data structures matter much more than trying to optimize everything at the end.",
   },
 ];
 

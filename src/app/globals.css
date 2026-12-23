@@ -325,6 +325,11 @@ html[data-theme="dark"] { color-scheme: dark; }
     box-shadow: 0 0 34px -14px var(--neon);
   }
   .glow-card:hover::before { opacity: 1; }
+  .rn-wire { fill: none; stroke: color-mix(in oklab, var(--neon) 32%, var(--line)); stroke-width: 1.5; }
+  .rn-spark { fill: none; stroke: var(--neon); stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 0.09 1.2; stroke-dashoffset: 0.1; animation: rn-spark 2.8s linear infinite; }
+  .rn-node { fill: var(--card); stroke: color-mix(in oklab, var(--neon) 30%, var(--line)); stroke-width: 1.2; }
+  .rn-art text { font: 500 13px var(--font-sans, inherit); fill: var(--ink); }
+  @keyframes rn-spark { to { stroke-dashoffset: -1.1; } }
   .neon-num {
     color: var(--neon);
     text-shadow: 0 0 10px color-mix(in oklab, var(--neon) 60%, transparent);
