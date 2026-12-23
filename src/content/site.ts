@@ -249,12 +249,6 @@ export const now = {
   href: "/work",
 };
 
-export const stats = [
-  { value: "50", label: "people use the notetaker I built" },
-  { value: "~70%", label: "faster note-taking after calls" },
-  { value: "4", label: "side projects shipped" },
-];
-
 export const notes = [
   {
     title: "A successful API call doesn’t mean success",

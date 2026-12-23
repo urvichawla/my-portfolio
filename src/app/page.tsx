@@ -11,7 +11,7 @@ import { Section } from "@/components/section";
 import { SocialLinks } from "@/components/social-links";
 import { RightNow } from "@/components/right-now";
 import { projects } from "@/content/projects";
-import { notes, site, stats } from "@/content/site";
+import { notes, site } from "@/content/site";
 
 export default function Home() {
   return (
@@ -69,19 +69,6 @@ export default function Home() {
             ))}
           </div>
           <PillLink href="/projects">Show all projects</PillLink>
-        </Section>
-
-        <Section id="numbers" title="By the numbers" wide>
-          <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
-            {stats.map((stat) => (
-              <div key={stat.label} data-perch="row" className="rise row">
-                <dt className="font-serif text-[44px] leading-none text-rose-ink italic sm:text-[52px]">
-                  <span data-perch-text>{stat.value}</span>
-                </dt>
-                <dd className="mt-3 max-w-[22ch] text-muted">{stat.label}</dd>
-              </div>
-            ))}
-          </dl>
         </Section>
 
         <Section id="learned" title="Lately I learned" wide>
